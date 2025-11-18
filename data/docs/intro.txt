@@ -1,0 +1,4 @@
+This project is a small advanced retrieval-augmented generation (RAG) pipeline.
+
+It uses local models and a vector index to answer questions about the documents in this folder.
+The pipeline runs through several steps: routing, retrieval, answer generation, self-critique, and an optional corrective pass.

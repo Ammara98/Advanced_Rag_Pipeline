@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langgraph
+langchain-core
+langchain-community
+faiss-cpu
+sentence-transformers
+requests
+numpy
+pydantic>=2.0.0

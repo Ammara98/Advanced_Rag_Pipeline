@@ -1,0 +1,9 @@
+Architecture overview
+
+1. Documents in the data/docs folder are split into chunks and embedded with a sentence-transformer model.
+2. Embeddings are stored in a FAISS index for fast similarity search.
+3. A query is routed into a light or heavy retrieval mode based on length and intent.
+4. Retrieved chunks are passed, along with the query, into a local LLaMA model served by Ollama.
+5. The LLM answer is then reviewed by a self-critique step, which decides if a corrective pass is needed.
+6. If needed, the pipeline re-runs retrieval with more context and asks the model to revise the answer.
+7. Answers are cached in a small SQLite database so repeated queries return instantly.
